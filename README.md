@@ -39,8 +39,8 @@ FFmpeg, Node.js, yt-dlp, dan yt-dlp-ejs **tidak perlu dipasang manual**. Script 
 3. Ambil script:
 
    ```bash
-   git clone https://github.com/dragonzords/YTDLP-gui.git
-   cd YTDLP-gui
+   git clone https://github.com/Argonstone-dev/ytdlp-gui/blob/main/README.md
+   cd ytdlp-gui
    ```
 
    Atau cukup salin `ytdlp-gui.py` ke folder pilihanmu.
