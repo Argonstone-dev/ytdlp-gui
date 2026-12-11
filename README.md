@@ -39,7 +39,7 @@ FFmpeg, Node.js, yt-dlp, dan yt-dlp-ejs **tidak perlu dipasang manual**. Script 
 3. Ambil script:
 
    ```bash
-   git clone https://github.com/Argonstone-dev/ytdlp-gui/blob/main/README.md
+   git clone https://github.com/Argonstone-dev/ytdlp-gui
    cd ytdlp-gui
    ```
 
